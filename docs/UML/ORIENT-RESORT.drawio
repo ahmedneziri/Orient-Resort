@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-27T20:40:00.000Z" version="24.7.17" type="device">
+  <diagram id="orient-resort-class-diagram" name="ORIENT-RESORT UML">
+    <mxGraphModel dx="1800" dy="1273" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1273" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="pkg_0" value="model" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#EEF4FA;swimlaneFillColor=#EEF4FA;strokeColor=#58738F;fontColor=#58738F;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="105" width="625" height="1085" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_1" value="service" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#EDF6F3;swimlaneFillColor=#EDF6F3;strokeColor=#4E8174;fontColor=#4E8174;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="105" width="585" height="620" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_2" value="ds" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#F4F0FA;swimlaneFillColor=#F4F0FA;strokeColor=#77639B;fontColor=#77639B;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="755" width="280" height="205" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_3" value="Princeton algs4 (external library)" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#F8F3EA;swimlaneFillColor=#F8F3EA;strokeColor=#9A7848;fontColor=#9A7848;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="985" y="755" width="290" height="435" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_4" value="app" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#EEF4FA;swimlaneFillColor=#EEF4FA;strokeColor=#58738F;fontColor=#58738F;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="105" width="450" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_5" value="benchmark" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#F0F5F8;swimlaneFillColor=#F0F5F8;strokeColor=#58738F;fontColor=#58738F;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="375" width="450" height="275" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_6" value="test" style="swimlane;html=1;startSize=34;horizontal=1;rounded=1;arcSize=10;fillColor=#F8F1F1;swimlaneFillColor=#F8F1F1;strokeColor=#986C6C;fontColor=#986C6C;fontSize=18;fontStyle=1;align=left;spacingLeft=12;whiteSpace=wrap;collapsible=0;container=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="690" width="450" height="265" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_food_menu" value="inherits" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#315A7D;strokeWidth=2;endArrow=block;endFill=0;startArrow=none;fontSize=12;fontColor=#29445C;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="FoodItem" target="MenuItem">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="262"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_table_order" value="owns active order 1 to 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#315A7D;strokeWidth=2;startArrow=diamond;startFill=1;endArrow=none;fontSize=11;fontColor=#29445C;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="RestaurantTable" target="Order">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="590"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_order_items" value="owns line items 1 to 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#315A7D;strokeWidth=2;startArrow=diamond;startFill=1;endArrow=none;fontSize=11;fontColor=#29445C;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="Order" target="OrderItem">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="502" y="790"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_item_food" value="references menu item" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#315A7D;strokeWidth=2;endArrow=none;startArrow=none;fontSize=11;fontColor=#29445C;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="OrderItem" target="FoodItem">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="915"/>
+              <mxPoint x="650" y="262"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_service_algs4" value="uses data structures" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=6 4;strokeColor=#7A8795;strokeWidth=1.5;endArrow=open;endFill=0;fontSize=11;fontColor=#586575;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="RestaurantService" target="Algs4Types">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="610"/>
+              <mxPoint x="1260" y="1010"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_main_service" value="calls application service" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=6 4;strokeColor=#7A8795;strokeWidth=1.5;endArrow=open;endFill=0;fontSize=11;fontColor=#586575;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="Main" target="RestaurantService">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="245"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_main_bench" value="runs benchmark option" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=6 4;strokeColor=#7A8795;strokeWidth=1.5;endArrow=open;endFill=0;fontSize=11;fontColor=#586575;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="Main" target="BenchmarkRunner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1535" y="355"/>
+              <mxPoint x="1535" y="425"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MenuItem" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;font-style:italic&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:15px&quot;&gt;MenuItem&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- name: String&lt;br/&gt;- category: String&lt;br/&gt;- price: int&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ getName(): String&lt;br/&gt;+ getCategory(): String&lt;br/&gt;+ getPrice(): int&lt;br/&gt;+ formatDisplay(): String&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="170" width="260" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="FoodItem" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;FoodItem&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ FoodItem(name, category, price)&lt;br/&gt;+ formatDisplay(): String&lt;br/&gt;+ toString(): String&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="190" width="245" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="RestaurantTable" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;RestaurantTable&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- tableNumber: int&lt;br/&gt;- occupied: boolean&lt;br/&gt;- guestCount: int&lt;br/&gt;- activeOrder: Order&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ occupy(guestCount): void&lt;br/&gt;+ getOrCreateOrder(): Order&lt;br/&gt;+ addItemToOrder(...): void&lt;br/&gt;+ resetToEmpty(): void&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="465" width="260" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="Order" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;Order&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ STATUS_OPEN / STATUS_CLOSED: String&lt;br/&gt;- nextOrderId: int {static}&lt;br/&gt;- orderId: int&lt;br/&gt;- tableNumber: int&lt;br/&gt;- items: ArrayList&amp;lt;OrderItem&amp;gt;&lt;br/&gt;- status: String&lt;br/&gt;- createdAt: LocalDateTime&lt;br/&gt;- inKitchenQueue: boolean&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ addOrMergeItem(...): void&lt;br/&gt;+ calculateTotal(): int&lt;br/&gt;+ close(): void&lt;br/&gt;+ isOpen(): boolean&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="430" width="245" height="305" as="geometry"/>
+        </mxCell>
+        <mxCell id="OrderItem" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;OrderItem&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- item: FoodItem&lt;br/&gt;- quantity: int&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ getItem(): FoodItem&lt;br/&gt;+ addQuantity(int): void&lt;br/&gt;+ getSubtotal(): int&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="835" width="245" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="RestaurantService" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#397667;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;RestaurantService&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- tablesByNumber: LinearProbingHashST&amp;lt;Integer, RestaurantTable&amp;gt;&lt;br/&gt;- menuByName: LinearProbingHashST&amp;lt;String, FoodItem&amp;gt;&lt;br/&gt;- categoryByCode: LinearProbingHashST&amp;lt;Character, String&amp;gt;&lt;br/&gt;- menuByPrice: BST&amp;lt;Integer, ArrayList&amp;lt;FoodItem&amp;gt;&amp;gt;&lt;br/&gt;- kitchenQueue: Queue&amp;lt;Order&amp;gt;&lt;br/&gt;- categories: ArrayList&amp;lt;String&amp;gt;&lt;br/&gt;- menuItems: FoodItem[]&lt;br/&gt;- tableCount: int&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ findTableByNumber(int): RestaurantTable&lt;br/&gt;+ addNewTable(): RestaurantTable&lt;br/&gt;+ findItemByName(String): FoodItem&lt;br/&gt;+ findItemsInPriceRange(int, int): ArrayList&amp;lt;FoodItem&amp;gt;&lt;br/&gt;+ getMenuSorted(Comparator): ArrayList&amp;lt;MenuItem&amp;gt;&lt;br/&gt;+ addItemToTableOrder(...): void&lt;br/&gt;+ getPendingKitchenOrders(): ArrayList&amp;lt;Order&amp;gt;&lt;br/&gt;+ serveNextKitchenOrder(): Order&lt;br/&gt;+ getCheapestItems(int): ArrayList&amp;lt;FoodItem&amp;gt;&lt;br/&gt;+ getMostExpensiveItems(int): ArrayList&amp;lt;FoodItem&amp;gt;&lt;br/&gt;+ generateReceipt(...): String&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#397667;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="715" y="165" width="535" height="455" as="geometry"/>
+        </mxCell>
+        <mxCell id="DataGenerator" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#397667;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;DataGenerator&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- CATEGORIES: String[] {static}&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ generateItems(count: int): FoodItem[] {static}&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#397667;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="715" y="620" width="250" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="CustomMergeSort" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#78649A;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;CustomMergeSort&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ BY_PRICE_ASC: Comparator&amp;lt;MenuItem&amp;gt; {static}&lt;br/&gt;+ BY_PRICE_DESC: Comparator&amp;lt;MenuItem&amp;gt; {static}&lt;br/&gt;+ BY_NAME_ASC: Comparator&amp;lt;MenuItem&amp;gt; {static}&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ sort(MenuItem[], Comparator): void {static}&lt;br/&gt;- merge(...): void {static}&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#78649A;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="710" y="820" width="240" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="Algs4Types" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#967444;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;font-style:italic&quot;&gt;&amp;lt;&amp;lt;external library&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:15px&quot;&gt;Princeton algs4 types&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;LinearProbingHashST&amp;lt;K, V&amp;gt;&lt;br/&gt;BST&amp;lt;K, V&amp;gt;&lt;br/&gt;Queue&amp;lt;Item&amp;gt;&lt;br/&gt;MinPQ&amp;lt;Key&amp;gt;&lt;br/&gt;MaxPQ&amp;lt;Key&amp;gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;Used by RestaurantService&lt;br/&gt;BST and LinearProbingHashST also used by benchmark&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#967444;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="850" width="240" height="285" as="geometry"/>
+        </mxCell>
+        <mxCell id="Main" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;Main&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- SCANNER: Scanner {static}&lt;br/&gt;- SERVICE: RestaurantService {static}&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ main(String[]): void {static}&lt;br/&gt;- printMainMenu(): void&lt;br/&gt;- handle...(): void&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="165" width="390" height="155" as="geometry"/>
+        </mxCell>
+        <mxCell id="BenchmarkRunner" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#315A7D;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;BenchmarkRunner&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- TEST_SIZES: int[] {static}&lt;br/&gt;- LOOKUP_COUNT: int {static}&lt;br/&gt;uses: DataGenerator, BST, LinearProbingHashST&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ runBenchmark(): void {static}&lt;br/&gt;- runOneSize(int): void&lt;br/&gt;+ main(String[]): void {static}&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#315A7D;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="450" width="390" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="TestSuite" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#263442;&quot;&gt;&lt;div style=&quot;text-align:center;font-weight:bold;color:#ffffff;background-color:#8E6262;padding:7px 5px;&quot;&gt;&lt;span style=&quot;font-size:15px&quot;&gt;TestSuite&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;- passedTests: int {static}&lt;br/&gt;tests: RestaurantService, Order, CustomMergeSort&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #C9D2DC;padding:6px 8px;font-size:12px;line-height:1.35;&quot;&gt;+ main(String[]): void {static}&lt;br/&gt;- testTableLookup(): boolean&lt;br/&gt;- testMenuLookup(): boolean&lt;br/&gt;- testDuplicatePrices(): boolean&lt;br/&gt;- testPriceRangeEdges(): boolean&lt;br/&gt;- testOrderMerging(): boolean&lt;br/&gt;- testKitchenQueue(): boolean&lt;br/&gt;- testMergeSort(): boolean&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;strokeColor=#8E6262;strokeWidth=1.6;fillColor=#FFFFFF;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="745" width="390" height="195" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml_legend" value="&lt;div style=&quot;font-family:Arial,sans-serif;font-size:12px;line-height:1.35;color:#526170;&quot;&gt;&lt;b&gt;UML notation&lt;/b&gt;&lt;br/&gt;Solid line + hollow triangle: inheritance&lt;br/&gt;Solid line + filled diamond: composition / ownership&lt;br/&gt;Dashed arrow: dependency / uses&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C5CED8;align=left;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1060" width="285" height="110" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
